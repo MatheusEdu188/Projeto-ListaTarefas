@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Tarefas</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <main>
+        <h1>Lista de Tarefas</h1>
+
+        <section class="section-tarefas">
+            <h2>Tarefas Pendentes</h2>
+            <button id="btn-adc-tarefa">Adicionar Tarefa</button>
+            <select id="tipo-itens-pesquisa">
+                <option value="todos">Todos</option>
+                <option value="baixa">Baixa</option>
+                <option value="media">Média</option>
+                <option value="alta">Alta</option>
+            </select>
+            <ul id="ul-tarefas">
+                <li class="concluida">Comprar leite</li>
+                <li class="alta">Enviar e-mail</li>
+                <li class="media">Reunião com equipe</li>
+                <li class="baixa">Limpar casa</li>
+            </ul>
+            <p>Clique na tarefa para marcar como concluida</p>
+        </section>
+
+
+        <section id="modal-adc">
+            <div class="modal-content"> 
+                <div class="modal-header">
+                    <h2>Adicionar Tarefa</h2>
+                    <button id="btn-fechar">X</button>
+
+                </div>
+                
+                <input type="text" id="input-tarefa" placeholder="Descrição da tarefa">
+                <select id="select-prioridade">
+                    <option value="baixa">Baixa</option>
+                    <option value="media">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+                <button id="btnAdicionarAlista">Adicionar</button>
+
+            </div>
+            
+        </section>
+    </main>
+
+    
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
